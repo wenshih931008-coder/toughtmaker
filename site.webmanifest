@@ -1,0 +1,22 @@
+{
+  "name": "塔芙藝術塗裝 TOUGHMAKER CULTURE CO., LTD.",
+  "short_name": "塔芙藝術塗裝",
+  "description": "以手作溫度，塑造空間的肌理。藝術塗料手工塗裝工作室。",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "assets/images/logo/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/logo/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
